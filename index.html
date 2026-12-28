@@ -1,18 +1,21 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+    <title>Portofolio | Faura Alyriana Shakira, S.Kom</title>
+    <meta name="description"
+        content="Portofolio Faura Alyriana Shakira, lulusan S1 Teknik Informatika yang berfokus pada pengembangan website, perancangan UI/UX, pengujian sistem, dan cloud computing.">
 
-    <link rel="stylesheet" href="templatemo-glossy-touch.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="templatemo-glossy-touch.css">
 </head>
 
-<body>
-    <div class="bg-shapes">
+<body class="single-page">
+    <!-- Elemen latar belakang animasi -->
+    <div class="bg-shapes" aria-hidden="true">
         <div class="shape"></div>
         <div class="shape"></div>
         <div class="shape"></div>
@@ -21,740 +24,844 @@
         <div class="shape"></div>
     </div>
 
-    <!-- SINGLE NAVIGATION HEADER -->
-    <header>
+    <!-- HEADER NAVIGASI -->
+    <header class="site-header">
         <div class="container">
-            <nav class="glass">
-                <div class="logo" onclick="showPage('home')">
+            <nav class="glass navbar-custom" aria-label="Navigasi utama">
+                <a href="#beranda" class="logo">
                     <div class="logo-icon">
-                        <svg viewBox="0 0 48 48" fill="white" xmlns="http://www.w3.org/2000/svg">
-                            <!-- Grid of circles with varying sizes -->
+                        <svg viewBox="0 0 48 48" fill="white" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                             <circle cx="16" cy="16" r="5" opacity="0.9" />
                             <circle cx="32" cy="16" r="4" opacity="0.8" />
                             <circle cx="16" cy="32" r="4" opacity="0.7" />
                             <circle cx="32" cy="32" r="5" opacity="0.85" />
-                            <!-- Small accent dots -->
                             <circle cx="24" cy="8" r="2" opacity="1" />
                             <circle cx="8" cy="24" r="2" opacity="0.9" />
                             <circle cx="40" cy="24" r="2" opacity="0.9" />
                             <circle cx="24" cy="40" r="2" opacity="1" />
-                            <!-- Tiny corner dots -->
                             <circle cx="8" cy="8" r="1" opacity="0.6" />
                             <circle cx="40" cy="8" r="1" opacity="0.6" />
                             <circle cx="8" cy="40" r="1" opacity="0.6" />
                             <circle cx="40" cy="40" r="1" opacity="0.6" />
                         </svg>
                     </div>
-                    <!-- <span>Faura Alyriana Shakira</span> -->
-                </div>
-                <div class="nav-links">
-                    <a href="#" onclick="showPage('home')" class="active">Home</a>
-                    <a href="#" onclick="showPage('about')">About Me</a>
-                    <a href="#" onclick="showPage('services')">My Work</a>
-                    <a href="#" onclick="showPage('sertif')">Certificate</a>
-                    <a href="#" onclick="showPage('contact')">Contact</a>
+                    <span>Faura Alyriana</span>
+                </a>
+
+                <button type="button" class="nav-toggle" aria-label="Buka menu navigasi" aria-expanded="false"
+                    aria-controls="navLinks">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <div class="nav-links" id="navLinks">
+                    <a href="#beranda" class="active">Beranda</a>
+                    <a href="#tentang">Tentang</a>
+                    <a href="#pengalaman">Pengalaman</a>
+                    <a href="#karya">Karya</a>
+                    <a href="#sertifikat">Sertifikat</a>
+                    <a href="#kontak">Kontak</a>
                 </div>
             </nav>
         </div>
     </header>
 
-    <!-- HOME PAGE -->
-    <div id="home" class="page active">
-        <div class="container">
-            <div class="content-wrapper">
-                <section class="hero glass">
+    <main>
+        <!-- BERANDA / HERO -->
+        <section id="beranda" class="section hero-section">
+            <div class="container">
+                <div class="hero hero-main glass">
                     <div class="hero-image">
-                        <img src="images/1776839130243.jpg" alt="Modern Technology Interaction" />
+                        <div class="hero-photo-frame">
+                            <img src="images/1776839130243.jpg" alt="Foto profil Faura Alyriana Shakira" />
+                        </div>
+                        <span class="status-badge">
+                            <span class="status-dot" aria-hidden="true"></span>
+                            Terbuka untuk peluang kerja
+                        </span>
                     </div>
+
                     <div class="hero-content">
+                        <p class="hero-eyebrow">Halo, perkenalkan saya</p>
                         <h1>Faura Alyriana Shakira, S.Kom</h1>
-                        <p></p>
-                        <a href="#" class="cta-button" onclick="showPage('about')">Learn More</a>
-                    </div>
-                </section>
-            </div>
-        </div>
-    </div>
-
-    <!-- ABOUT PAGE -->
-    <div id="about" class="page">
-        <div class="container">
-            <div class="content-wrapper">
-                <section class="about-content">
-                    <div class="about-text glass">
-                        <h2>About Me</h2>
-                        <p>Lulusan program studi Strata Satu Teknik Informatika dari Universitas Teknologi Bandung.
-                            Berpengalaman dalam pengembangan website, perancangan UI/UX, pengujian sistem (testing),
-                            serta penyusunan dokumentasi teknis. </p>
-                        <p>Terampil dalam menggunakan Visual Studio Code sebagai lingkungan pengembangan, serta berbagai
-                            tools dan teknologi pendukung lainnya.</p>
-                        <p>Mampu beradaptasi dengan perkembangan teknologi untuk meningkatkan efisiensi dan efektivitas
-                            kerja.</p>
-                    </div>
-                    <div class="stats">
-                        <div class="stat-card glass">
-                            <div class="stat-number">Universitas Teknologi Bandung</div>
-                            <div class="stat-label">Sep 2021 - Agu 2025
-                                <p>S1 Teknik Informatika, lulus dengan IPK akhir 3.69</p>
-                            </div>
-                        </div>
-                        <div class="stat-card glass">
-                            <div class="stat-number">Lithan EduCLaas</div>
-                            <div class="stat-label">Sep 2022 - 2024
-                                <p>Mengikuti program bootcamp dengan memilih learning path Software Engineering</p>
-                            </div>
-                        </div>
-                        <div class="stat-card glass">
-                            <div class="stat-number">Bangkit Academy</div>
-                            <div class="stat-label">Sep 2024 - Des 2024
-                                <p>Mengikuti program Kampus Merdeka di mitra Bangkit Academy dengan memilih learning
-                                    path Cloud Computing</p>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                <section class="features">
-                    <div class="feature-card glass">
-                        <div class="feature-icon">
-                            <img src="images/html.png" alt="" width="90%">
-                        </div>
-                        <h3>HTML</h3>
-                    </div>
-
-                    <div class="feature-card glass">
-                        <div class="feature-icon">
-                            <img src="images/CSS-Logo-2011.png" alt="" width="70%">
-                        </div>
-                        <h3>CSS</h3>
-                    </div>
-
-                    <div class="feature-card glass">
-                        <div class="feature-icon">
-                            <img src="images/JavaScript-Logo.png" alt="" width="70%">
-                        </div>
-                        <h3>Javascript</h3>
-                    </div>
-
-                    <div class="feature-card glass">
-                        <div class="feature-icon">
-                            <img src="images/bootstrap.png" alt="" width="100%">
-                        </div>
-                        <h3>Bootstrap</h3>
-                    </div>
-
-                    <div class="feature-card glass">
-                        <div class="feature-icon">
-                            <img src="images/react-logo-rounded-free-png.png" alt="" width="70%">
-                        </div>
-                        <h3>React.js</h3>
-                    </div>
-
-                    <div class="feature-card glass">
-                        <div class="feature-icon">
-                            <img src="images/Visual_Studio_Code_0.10.1_icon.png" alt="" width="70%">
-                        </div>
-                        <h3>Visual Studio Code</h3>
-                    </div>
-
-                    <div class="feature-card glass">
-                        <div class="feature-icon">
-                            <img src="images/logo-mysql-mysql-logo-png-images-are-download-crazypng-21.png" alt=""
-                                width="90%">
-                        </div>
-                        <h3>MySQL</h3>
-                    </div>
-
-                    <div class="feature-card glass">
-                        <div class="feature-icon">
-                            <img src="images/XAMPP-Logo-Vector-02-scaled-removebg-preview.png" alt="" width="80%">
-                        </div>
-                        <h3>XAMPP</h3>
-                    </div>
-
-                    <div class="feature-card glass">
-                        <div class="feature-icon">
-                            <img src="images/postman-api-platform-logo-png_seeklogo-446859-removebg-preview.png" alt=""
-                                width="70%">
-                        </div>
-                        <h3>Postman</h3>
-                    </div>
-
-                    <div class="feature-card glass">
-                        <div class="feature-icon">
-                            <img src="images/images-removebg-preview.png" alt="" width="90%">
-                        </div>
-                        <h3>Axure</h3>
-                    </div>
-
-                    <div class="feature-card glass">
-                        <div class="feature-icon">
-                            <img src="images/6fe8c744-e5e1-40f1-a462-9d1793090d6e-cover-removebg-preview.png" alt=""
-                                width="90%">
-                        </div>
-                        <h3>Figma</h3>
-                    </div>
-
-                    <div class="feature-card glass">
-                        <div class="feature-icon">
-                            <img src="images/31b6ad5c-b404-4086-a685-89b1d5294f1c-cover.png" alt="" width="70%">
-                        </div>
-                        <h3>Microsoft Office</h3>
-                    </div>
-                </section>
-
-                <!-- <section class="about-content">
-                    <div class="about-text glass">
-                        <h2>About Our Vision</h2>
-                        <p>We believe in creating digital experiences that feel natural and intuitive. Our glass
-                            morphism design philosophy combines transparency, depth, and subtle animations to create
-                            interfaces that users love to interact with.</p>
-                        <p>Founded in 2024, our team of designers and developers are passionate about pushing the
-                            boundaries of web design while maintaining accessibility and performance standards.</p>
-                        <p>Every project we undertake is crafted with attention to detail, ensuring that form follows
-                            function while never compromising on aesthetic beauty.</p>
-                    </div>
-                    <div class="stats">
-                        <div class="stat-card glass">
-                            <div class="stat-number">150+</div>
-                            <div class="stat-label">Projects Completed</div>
-                        </div>
-                        <div class="stat-card glass">
-                            <div class="stat-number">50+</div>
-                            <div class="stat-label">Happy Clients</div>
-                        </div>
-                        <div class="stat-card glass">
-                            <div class="stat-number">3</div>
-                            <div class="stat-label">Years Experience</div>
-                        </div>
-                        <div class="stat-card glass">
-                            <div class="stat-number">24/7</div>
-                            <div class="stat-label">Support Available</div>
-                        </div>
-                    </div>
-                </section>
-
-                <section class="team-section">
-                    <h2>Meet Our Team</h2>
-                    <div class="team-grid">
-                        <div class="team-member glass">
-                            <div class="team-avatar">👨‍💼</div>
-                            <h3>John Anderson</h3>
-                            <p class="role">CEO & Founder</p>
-                            <p class="bio">Visionary leader with 15+ years in digital innovation, driving our mission to
-                                create exceptional user experiences.</p>
-                            <div class="team-social">
-                                <a href="#" title="Email">📧</a>
-                                <a href="#" title="LinkedIn">💼</a>
-                                <a href="#" title="Twitter">🐦</a>
-                            </div>
-                        </div>
-                        <div class="team-member glass">
-                            <div class="team-avatar">👩‍🎨</div>
-                            <h3>Sarah Chen</h3>
-                            <p class="role">Creative Director</p>
-                            <p class="bio">Award-winning designer specializing in modern UI/UX, bringing artistic vision
-                                to every project.</p>
-                            <div class="team-social">
-                                <a href="#" title="Email">📧</a>
-                                <a href="#" title="LinkedIn">💼</a>
-                                <a href="#" title="Portfolio">🎨</a>
-                            </div>
-                        </div>
-                        <div class="team-member glass">
-                            <div class="team-avatar">👨‍💻</div>
-                            <h3>Michael Torres</h3>
-                            <p class="role">Lead Developer</p>
-                            <p class="bio">Full-stack expert passionate about clean code and innovative web
-                                technologies.</p>
-                            <div class="team-social">
-                                <a href="#" title="Email">📧</a>
-                                <a href="#" title="LinkedIn">💼</a>
-                                <a href="#" title="GitHub">💻</a>
-                            </div>
-                        </div>
-                        <div class="team-member glass">
-                            <div class="team-avatar">👩‍💻</div>
-                            <h3>Emma Wilson</h3>
-                            <p class="role">Senior Developer</p>
-                            <p class="bio">Frontend specialist with expertise in React and modern JavaScript frameworks.
-                            </p>
-                            <div class="team-social">
-                                <a href="#" title="Email">📧</a>
-                                <a href="#" title="LinkedIn">💼</a>
-                                <a href="#" title="GitHub">💻</a>
-                            </div>
-                        </div>
-                        <div class="team-member glass">
-                            <div class="team-avatar">👨‍🎨</div>
-                            <h3>David Kim</h3>
-                            <p class="role">UX Designer</p>
-                            <p class="bio">User experience expert focused on creating intuitive and accessible digital
-                                products.</p>
-                            <div class="team-social">
-                                <a href="#" title="Email">📧</a>
-                                <a href="#" title="LinkedIn">💼</a>
-                                <a href="#" title="Behance">🎨</a>
-                            </div>
-                        </div>
-                        <div class="team-member glass">
-                            <div class="team-avatar">👩‍💼</div>
-                            <h3>Lisa Martinez</h3>
-                            <p class="role">Project Manager</p>
-                            <p class="bio">Certified PMP with a track record of delivering complex projects on time and
-                                budget.</p>
-                            <div class="team-social">
-                                <a href="#" title="Email">📧</a>
-                                <a href="#" title="LinkedIn">💼</a>
-                                <a href="#" title="Calendar">📅</a>
-                            </div>
-                        </div>
-                    </div>
-                </section> -->
-            </div>
-        </div>
-    </div>
-
-    <!-- SERVICES PAGE -->
-    <div id="services" class="page">
-        <div class="container">
-            <div class="content-wrapper">
-                <section class="hero glass">
-                    <h1>My Work</h1>
-                    <p>Kumpulan proyek akademik dan personal yang menunjukkan kemampuan saya.</p>
-                </section>
-
-                <section class="services-grid">
-                    <!-- PORTO 1, ABC LEARNING CENTER -->
-                    <div class="service-card glass">
-                        <div class="service-header">
-                            <div class="service-icon">🎨</div>
-                            <h3>ABC Learning Center</h3>
-                        </div>
-                        <p>Projek pertama yang dikerjakan saat mengikuti bootcamp di Lithan EduCLaas.</p>
-                        <ul class="service-features">
-                            <li>Website</li>
-                            <li>Projek Individu</li>
-                            <li>HTML, CSS & Javascript</li>
-                        </ul>
-                        <a href="portfolio/abcLearningCenter.html" class="cta-button">Lihat Selengkapnya</a>
-                    </div>
-
-                    <!-- PORTO 2, ABC JOBS PROTOTYPE -->
-                    <div class="service-card glass">
-                        <div class="service-header">
-                            <div class="service-icon">💻</div>
-                            <h3>ABC Jobs</h3>
-                        </div>
-                        <p>Projek kedua yang dikerjakan saat mengikuti bootcamp di Lithan EduCLaas.</p>
-                        <ul class="service-features">
-                            <li>Prototype</li>
-                            <li>Projek Individu</li>
-                            <li>Menggunakan Axure</li>
-                        </ul>
-                        <a href="portfolio/abcJobsProto.html" class="cta-button">Lihat Selengkapnya</a>
-                    </div>
-
-                    <!-- PORTO 3, ABC JOBS WEBSITE -->
-                    <div class="service-card glass">
-                        <div class="service-header">
-                            <div class="service-icon">📱</div>
-                            <h3>ABC Jobs</h3>
-                        </div>
-                        <p>Projek membuat website, yang dikerjakan saat mengikuti bootcamp di Lithan EduClaas.</p>
-                        <ul class="service-features">
-                            <li>Website</li>
-                            <li>Projek Individu</li>
-                            <li>HTML, Bootstrap & Java Spring</li>
-                        </ul>
-                        <a href="portfolio/abcJobsWeb.html" class="cta-button">Lihat Selengkapnya</a>
-                    </div>
-
-                    <!-- PORTO 4, ABC CARS -->
-                    <div class="service-card glass">
-                        <div class="service-header">
-                            <div class="service-icon">🚘</div>
-                            <h3>ABC Cars</h3>
-                        </div>
-                        <p>Projek membuat website, yang dikerjakan saat mengikuti bootcamp di Lithan EduClaas.</p>
-                        <ul class="service-features">
-                            <li>Website</li>
-                            <li>Projek Individu</li>
-                            <li>Bootstrap & Java spring Boot</li>
-                        </ul>
-                        <a href="portfolio/abcCars.html" class="cta-button">Lihat Selengkapnya</a>
-                    </div>
-
-                    <!-- PORTO 5, KNOW YOUR NEIGHBORHOOD -->
-                    <div class="service-card glass">
-                        <div class="service-header">
-                            <div class="service-icon">☁️</div>
-                            <h3>Know Your Neighborhood</h3>
-                        </div>
-                        <p>Projek membuat website, yang dikerjakan saat mengikuti bootcamp di Lithan EduClaas.
+                        <p class="hero-role">Pengembang Website &bull; Perancang UI/UX &bull; Cloud Computing</p>
+                        <p class="hero-summary">
+                            Lulusan S1 Teknik Informatika yang berfokus membangun website responsif, merancang
+                            antarmuka pengguna yang intuitif, melakukan pengujian sistem, serta menyusun dokumentasi
+                            teknis yang rapi.
                         </p>
-                        <ul class="service-features">
-                            <li>Website</li>
-                            <li>Project Individu</li>
-                            <li>React.js & Java Spring</li>
-                        </ul>
-                        <a href="portfolio/kyn.html" class="cta-button">Lihat Selengkapnya</a>
-                    </div>
 
-                    <!-- PORTO 6, WORD WIZARDRY -->
-                    <div class="service-card glass">
-                        <div class="service-header">
-                            <div class="service-icon">🎓</div>
-                            <h3>Word Wizardry</h3>
+                        <div class="hero-actions">
+                            <a href="#karya" class="cta-button cta-primary">Lihat Karya</a>
+                            <a href="#kontak" class="cta-button cta-secondary">Hubungi Saya</a>
                         </div>
-                        <p>Projek yang dikerjakan untuk memenuhi tugas akhir perkuliahan.</p>
-                        <ul class="service-features">
-                            <li>Website</li>
-                            <li>Projek Individu</li>
-                            <li>HTML, CSS, Bootstrap & Javascript</li>
-                        </ul>
-                        <a href="portfolio/ww.html" class="cta-button">Lihat Selengkapnya</a>
-                    </div>
 
-                    <!-- PORTO 7, MINDFULL MENTOR -->
-                    <div class="service-card glass">
-                        <div class="service-header">
-                            <div class="service-icon">🍃</div>
-                            <h3>MindFull Mentor</h3>
+                        <div class="hero-socials">
+                            <a href="mailto:fauraalyrianas@gmail.com" class="social-pill" title="Kirim Email">
+                                Email
+                            </a>
+                            <a href="https://wa.me/6287837659605" target="_blank" rel="noopener noreferrer"
+                                class="social-pill" title="Hubungi via WhatsApp">
+                                WhatsApp
+                            </a>
+                            <a href="https://www.linkedin.com/in/faura-alyriana-shakira-021b97250/" target="_blank"
+                                rel="noopener noreferrer" class="social-pill" title="Profil LinkedIn">
+                                LinkedIn
+                            </a>
                         </div>
-                        <p>Projek kelompok yang dikerjakan untuk memenuhi tugas akhir perkuliahan.</p>
-                        <ul class="service-features">
-                            <li>Prototype</li>
-                            <li>Projek Kelompok</li>
-                            <li>Menggunakan Figma</li>
-                        </ul>
-                        <a href="portfolio/mm.html" class="cta-button">Lihat Selengkapnya</a>
                     </div>
+                </div>
 
-                    <!-- PORTO 8, MANGOCHECK -->
-                    <div class="service-card glass">
-                        <div class="service-header">
-                            <div class="service-icon">☁️</div>
-                            <h3>MangoCheck</h3>
-                        </div>
-                        <p>Projek yang dikerjakan saat mengikuti Bangkit Academy dan dilanjutkan sebagai Skripsi.</p>
-                        <ul class="service-features">
-                            <li>Website & Cloud Computing</li>
-                            <li>Projek Kelompok</li>
-                            <li>Google Cloud Platform, React.js & Python</li>
-                        </ul>
-                        <a href="portfolio/mangoCheck.html" class="cta-button">Lihat Selengkapnya</a>
+                <!-- Highlight ringkas -->
+                <div class="highlights-grid reveal">
+                    <div class="highlight-card glass">
+                        <span class="highlight-value">3.68</span>
+                        <span class="highlight-label">IPK S1 Teknik Informatika</span>
                     </div>
-
-                    <!-- PORTO 9, -->
-                    <!-- <div class="service-card glass">
-                        <div class="service-header">
-                            <div class="service-icon">💍</div>
-                            <h3>Wedding Invitation</h3>
-                        </div>
-                        <p>Protect your digital assets with comprehensive security solutions and threat protection.</p>
-                        <ul class="service-features">
-                            <li>Website</li>
-                            <li>Projek Pribadi</li>
-                            <li>HTML, CSS, Javascript & Bootstrap</li>
-                        </ul>
-                        <a href="/portfolio/wi.html" class="cta-button">Lihat Selengkapnya</a>
-                    </div> -->
-                </section>
+                    <div class="highlight-card glass">
+                        <span class="highlight-value">9</span>
+                        <span class="highlight-label">Proyek Pilihan</span>
+                    </div>
+                    <div class="highlight-card glass">
+                        <span class="highlight-value">10</span>
+                        <span class="highlight-label">Sertifikat Dicoding</span>
+                    </div>
+                    <div class="highlight-card glass">
+                        <span class="highlight-value">2</span>
+                        <span class="highlight-label">Program Kampus &amp; Bootcamp</span>
+                    </div>
+                </div>
             </div>
-        </div>
-    </div>
+        </section>
 
-    <!-- SERTIFIKAT PAGE  -->
-    <div id="sertif" class="page">
-        <div class="container">
-            <div class="content-wrapper">
-                <div class="row">
-                    <div class="col-md-6">
-                        <div class="accordion accordion-flush trans" id="accordionFlushExample">
-                            <!-- SERTIF 1 DASAR PEMROGRAMAN PENGEMBANG SOFTWARE -->
-                            <div class="accordion-item">
-                                <h3 class="accordion-header">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#flush-collapseOne" aria-expanded="false"
-                                        aria-controls="flush-collapseOne">
-                                        Memulai Dasar Pemrograman untuk Menjadi Pengembang Software - Dicoding
-                                    </button>
-                                </h3>
-                                <div id="flush-collapseOne" class="accordion-collapse collapse"
-                                    data-bs-parent="#accordionFlushExample">
-                                    <div class="accordion-body">
-                                        <a href="https://www.dicoding.com/certificates/NVP7QRO1WZR0">
-                                            <img src="images/sertif/Dasar Software.jpg"
-                                                alt="Memulai Dasar Pemrograman untuk Menjadi Pengembang Software"
-                                                width="100%" />
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- SERTIF 2 LOGIKA PEMROGRAMAN -->
-                            <div class="accordion-item">
-                                <h2 class="accordion-header">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#flush-collapseTwo" aria-expanded="false"
-                                        aria-controls="flush-collapseTwo">
-                                        Pengenalan ke Logika Pemrograman (Programming Logic 101) - Dicoding
-                                    </button>
-                                </h2>
-                                <div id="flush-collapseTwo" class="accordion-collapse collapse"
-                                    data-bs-parent="#accordionFlushExample">
-                                    <div class="accordion-body">
-                                        <a href="https://www.dicoding.com/certificates/2VX3RQJJNZYQ">
-                                            <img src="images/sertif/logika.jpg"
-                                                alt="Sertifikat Pengenalan ke Logika Pemrograman (Programming Logic 101)"
-                                                width="100%" />
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- SERTIF 3 GITHUB -->
-                            <div class="accordion-item">
-                                <h2 class="accordion-header">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#flush-collapseThree" aria-expanded="false"
-                                        aria-controls="flush-collapseThree">
-                                        Belajar Dasar Git dengan GitHub - Dicoding
-                                    </button>
-                                </h2>
-                                <div id="flush-collapseThree" class="accordion-collapse collapse"
-                                    data-bs-parent="#accordionFlushExample">
-                                    <div class="accordion-body">
-                                        <a href="https://www.dicoding.com/certificates/2VX3RGJD3ZYQ">
-                                            <img src="images/sertif/GITHUB.jpg" alt="Belajar Dasar Git dengan GitHub"
-                                                width="100%" />
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- SERTIF 4 JAVASCRIPT -->
-                            <div class="accordion-item">
-                                <h2 class="accordion-header">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#flush-collapseFour" aria-expanded="false"
-                                        aria-controls="flush-collapseFour">
-                                        Belajar Dasar Pemograman JavaScript - Dicoding
-                                    </button>
-                                </h2>
-                                <div id="flush-collapseFour" class="accordion-collapse collapse"
-                                    data-bs-parent="#accordionFlushExample">
-                                    <div class="accordion-body">
-                                        <a href="https://www.dicoding.com/certificates/MRZMWW42NPYQ">
-                                            <img src="images/sertif/js.jpg"
-                                                alt="Sertifikat Belajar Dasar Pemograman Web" width="100%" />
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- SERTIF 5 DASAR WEB -->
-                            <div class="accordion-item">
-                                <h3 class="accordion-header">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#flush-collapseFive" aria-expanded="false"
-                                        aria-controls="flush-collapseFive">
-                                        Belajar Dasar Pemograman Web - Dicoding
-                                    </button>
-                                </h3>
-                                <div id="flush-collapseFive" class="accordion-collapse collapse"
-                                    data-bs-parent="#accordionFlushExample">
-                                    <div class="accordion-body">
-                                        <a href="https://www.dicoding.com/certificates/JMZVOO23NXN9">
-                                            <img src="images/sertif/web.jpg"
-                                                alt="Sertifikat Belajar Dasar Pemograman Web" width="100%" />
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
+        <!-- TENTANG SAYA, PENDIDIKAN & KEAHLIAN -->
+        <section id="tentang" class="section">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-kicker">Profil</span>
+                    <h2>Tentang Saya</h2>
+                    <p>Latar belakang pendidikan, pengalaman program pelatihan, dan teknologi yang saya gunakan.</p>
+                </div>
+
+                <div class="about-layout reveal">
+                    <div class="about-text glass">
+                        <h3>Ringkasan</h3>
+                        <p>
+                            Lulusan program studi Strata Satu Teknik Informatika dari Universitas Teknologi Bandung.
+                            Berpengalaman dalam pengembangan website, perancangan UI/UX, pengujian sistem
+                            <em>(testing)</em>, serta penyusunan dokumentasi teknis.
+                        </p>
+                        <p>
+                            Terampil menggunakan Visual Studio Code sebagai lingkungan pengembangan, beserta berbagai
+                            alat dan teknologi pendukung lainnya. Mampu beradaptasi dengan perkembangan teknologi untuk
+                            meningkatkan efisiensi dan efektivitas kerja.
+                        </p>
+                        <div class="focus-chips">
+                            <span class="chip">Pengembangan Web</span>
+                            <span class="chip">Perancangan UI/UX</span>
+                            <span class="chip">Pengujian Sistem</span>
+                            <span class="chip">Dokumentasi Teknis</span>
                         </div>
                     </div>
 
-                    <div class="col-md-6">
-                        <div class="accordion accordion-flush trans" id="accordionFlushExample">
-                            <!-- SERTIF 6 FRONTEND PEMULA -->
-                            <div class="accordion-item">
-                                <h2 class="accordion-header">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#flush-collapseSix" aria-expanded="false"
-                                        aria-controls="flush-collapseSix">
-                                        Belajar Membuat Front-End Web untuk Pemula - Dicoding
-                                    </button>
-                                </h2>
-                                <div id="flush-collapseSix" class="accordion-collapse collapse"
-                                    data-bs-parent="#accordionFlushExample">
-                                    <div class="accordion-body">
-                                        <a href="https://www.dicoding.com/certificates/N9ZONN65DXG5">
-                                            <img src="images/sertif/Frontend Pemula.jpg"
-                                                alt="Sertifikat Belajar Dasar Pemograman Web" width="100%" />
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- SERTIF 7 WEB DENGAN REACT-->
-                            <div class="accordion-item">
-                                <h2 class="accordion-header">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#flush-collapseSeven" aria-expanded="false"
-                                        aria-controls="flush-collapseSeven">
-                                        Belajar Membuat Aplikasi Web dengan React - Dicoding
-                                    </button>
-                                </h2>
-                                <div id="flush-collapseSeven" class="accordion-collapse collapse"
-                                    data-bs-parent="#accordionFlushExample">
-                                    <div class="accordion-body">
-                                        <a href="https://www.dicoding.com/certificates/98XW08JRJXM3">
-                                            <img src="images/sertif/react.jpg"
-                                                alt="Belajar Membuat Aplikasi Web dengan React" width="100%" />
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- SERTIF 8 BACKEND DENGAN CLOUD -->
-                            <div class="accordion-item">
-                                <h2 class="accordion-header">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#flush-collapseEight" aria-expanded="false"
-                                        aria-controls="flush-collapseEight">
-                                        Belajar Membuat Aplikasi Back-End untuk Pemula dengan Google Cloud - Dicoding
-                                    </button>
-                                </h2>
-                                <div id="flush-collapseEight" class="accordion-collapse collapse"
-                                    data-bs-parent="#accordionFlushExample">
-                                    <div class="accordion-body">
-                                        <a href="https://www.dicoding.com/certificates/GRX540GM2P0M">
-                                            <img src="images/sertif/backend cloud.jpg"
-                                                alt="Belajar Membuat Aplikasi Back-End untuk Pemula dengan Google Cloud"
-                                                width="100%" />
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- SERTIF 9 GOOGLE CLOUD ENGINEER -->
-                            <div class="accordion-item">
-                                <h2 class="accordion-header">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#flush-collapseNine" aria-expanded="false"
-                                        aria-controls="flush-collapseNine">
-                                        Menjadi Google Cloud Engineer - Dicoding
-                                    </button>
-                                </h2>
-                                <div id="flush-collapseNine" class="accordion-collapse collapse"
-                                    data-bs-parent="#accordionFlushExample">
-                                    <div class="accordion-body">
-                                        <a href="https://www.dicoding.com/certificates/L4PQ5YW9QZO1">
-                                            <img src="images/sertif/cloud engineer.jpg"
-                                                alt="Menjadi Google Cloud Engineer" width="100%" />
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- SERTIF 10 PENERAPAN AI DENGAN GOOGLE CLOUD -->
-                            <div class="accordion-item">
-                                <h2 class="accordion-header">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#flush-collapseTen" aria-expanded="false"
-                                        aria-controls="flush-collapseTen">
-                                        Belajar Penerapan Machine Learning dengan Google Cloud - Dicoding
-                                    </button>
-                                </h2>
-                                <div id="flush-collapseTen" class="accordion-collapse collapse"
-                                    data-bs-parent="#accordionFlushExample">
-                                    <div class="accordion-body">
-                                        <a href="https://www.dicoding.com/certificates/6RPNY5R79Z2M">
-                                            <img src="images/sertif/AI dengan Cloud.jpg"
-                                                alt="Belajar Penerapan Machine Learning dengan Google Cloud" width="100%" />
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
+                    <div class="journey-card glass">
+                        <h3>Pendidikan &amp; Program</h3>
+                        <div class="timeline">
+                            <article class="timeline-item">
+                                <span class="timeline-period">Sep 2024 – Des 2024</span>
+                                <h4>Bangkit Academy</h4>
+                                <p>Program Kampus Merdeka dengan jalur belajar <em>Cloud Computing</em>.</p>
+                            </article>
+                            <article class="timeline-item">
+                                <span class="timeline-period">Sep 2022 – 2024</span>
+                                <h4>Lithan EduCLaas</h4>
+                                <p>Program bootcamp dengan jalur belajar <em>Software Engineering</em>.</p>
+                            </article>
+                            <article class="timeline-item">
+                                <span class="timeline-period">Sep 2021 – Agu 2025</span>
+                                <h4>Universitas Teknologi Bandung</h4>
+                                <p>S1 Teknik Informatika, lulus dengan IPK akhir <strong>3.68</strong>.</p>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Keahlian dikelompokkan agar lebih ringkas -->
+                <div class="skills-group-grid reveal">
+                    <div class="skill-group glass">
+                        <h3>Pengembangan Web</h3>
+                        <div class="skill-chips">
+                            <span class="skill-chip">
+                                <img src="images/html.png" alt="Logo HTML">
+                                HTML
+                            </span>
+                            <span class="skill-chip">
+                                <img src="images/CSS-Logo-2011.png" alt="Logo CSS">
+                                CSS
+                            </span>
+                            <span class="skill-chip">
+                                <img src="images/JavaScript-Logo.png" alt="Logo JavaScript">
+                                JavaScript
+                            </span>
+                            <span class="skill-chip">
+                                <img src="images/bootstrap.png" alt="Logo Bootstrap">
+                                Bootstrap
+                            </span>
+                            <span class="skill-chip">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path fill="#38BDF8"
+                                        d="M12.001 4.8c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.913.228 1.565.89 2.288 1.624C13.666 10.618 15.027 12 18.001 12c3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.913-.228-1.565-.89-2.288-1.624C16.337 6.182 14.976 4.8 12.001 4.8zm-6 7.2c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.913.228 1.565.89 2.288 1.624 1.177 1.194 2.538 2.576 5.512 2.576 3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.913-.228-1.565-.89-2.288-1.624C10.337 13.382 8.976 12 6.001 12z" />
+                                </svg>
+                                Tailwind CSS
+                            </span>
+                            <span class="skill-chip">
+                                <img src="images/react-logo-rounded-free-png.png" alt="Logo React.js">
+                                React.js
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="skill-group glass">
+                        <h3>Basis Data, Pengujian &amp; Alat</h3>
+                        <div class="skill-chips">
+                            <span class="skill-chip">
+                                <img src="images/logo-mysql-mysql-logo-png-images-are-download-crazypng-21.png"
+                                    alt="Logo MySQL">
+                                MySQL
+                            </span>
+                            <span class="skill-chip">
+                                <img src="images/XAMPP-Logo-Vector-02-scaled-removebg-preview.png" alt="Logo XAMPP">
+                                XAMPP
+                            </span>
+                            <span class="skill-chip">
+                                <img src="images/postman-api-platform-logo-png_seeklogo-446859-removebg-preview.png"
+                                    alt="Logo Postman">
+                                Postman
+                            </span>
+                            <span class="skill-chip">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path fill="#ffffff"
+                                        d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.69-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.67.8.55C20.21 21.39 23.5 17.08 23.5 12 23.5 5.65 18.35.5 12 .5z" />
+                                </svg>
+                                Git &amp; GitHub
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="skill-group glass">
+                        <h3>Desain &amp; Produktivitas</h3>
+                        <div class="skill-chips">
+                            <span class="skill-chip">
+                                <img src="images/6fe8c744-e5e1-40f1-a462-9d1793090d6e-cover-removebg-preview.png"
+                                    alt="Logo Figma">
+                                Figma
+                            </span>
+                            <span class="skill-chip">
+                                <img src="images/images-removebg-preview.png" alt="Logo Axure">
+                                Axure
+                            </span>
+                            <span class="skill-chip">
+                                <img src="images/Visual_Studio_Code_0.10.1_icon.png" alt="Logo Visual Studio Code">
+                                Visual Studio Code
+                            </span>
+                            <span class="skill-chip">
+                                <img src="images/31b6ad5c-b404-4086-a685-89b1d5294f1c-cover.png"
+                                    alt="Logo Microsoft Office">
+                                Microsoft Office
+                            </span>
                         </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </div>
+        </section>
 
-    <!-- CONTACT PAGE -->
-    <div id="contact" class="page">
-        <div class="container">
-            <div class="content-wrapper">
-                <section class="contact-grid">
-                    <div class="contact-form glass">
-                        <h2>Get In Touch</h2>
-                        <div class="map-container">
-                            <div class="map-placeholder">
-                                <div class="map-placeholder-icon">🗺️</div>
-                                <p><strong>Kp. Baru, Desa Sindangsari, Kecamatan Leuwigoong, Kabupaten Garut.</strong>
-                                </p>
-                                <p></p>
-                                <iframe
-                                    src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3959.1816207858806!2d107.94831417499819!3d-7.104938992898436!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zN8KwMDYnMTcuOCJTIDEwN8KwNTcnMDMuMiJF!5e0!3m2!1sen!2sid!4v1774608701011!5m2!1sen!2sid"
-                                    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
-                                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <!-- PENGALAMAN -->
+        <section id="pengalaman" class="section">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-kicker">Rekam Jejak</span>
+                    <h2>Pengalaman</h2>
+                    <p>Pengalaman kerja dan magang di bidang pengembangan web serta teknologi informasi.</p>
+                </div>
+
+                <div class="experience-timeline">
+                    <!-- 1. PT Trainers Management Indonesia -->
+                    <article class="exp-card glass reveal">
+                        <div class="exp-marker" aria-hidden="true"></div>
+                        <div class="exp-header">
+                            <div>
+                                <span class="exp-type">Magang &bull; MagangHub Kemnaker</span>
+                                <h3>IT &amp; Web Innovation</h3>
+                                <p class="exp-org">PT Trainers Management Indonesia</p>
                             </div>
+                            <span class="exp-period">Sep 2026 – Feb 2027</span>
                         </div>
-                    </div>
+                        <ul class="exp-list">
+                            <li>Pengalaman magang saat mengikuti program <strong>MagangHub Kemnaker</strong> di PT
+                                Trainers Management Indonesia.</li>
+                            <li>Mengembangkan antarmuka (<em>frontend</em>) dashboard internal perusahaan berbasis
+                                <em>Role-Based Access Control</em> (RBAC) menggunakan <strong>React.js</strong>, serta
+                                melakukan integrasi dengan <strong>REST API</strong> untuk mendukung pengelolaan data
+                                dan hak akses pengguna.</li>
+                            <li>Melakukan koordinasi dengan tim <em>Finance</em> untuk menggali kebutuhan pengguna
+                                (<em>user requirements</em>), melakukan validasi, serta memastikan kesesuaian fitur
+                                yang dikembangkan dengan kebutuhan operasional.</li>
+                            <li>Melaksanakan pengujian fungsional (<em>functional testing</em>) terhadap fitur
+                                dashboard serta menyusun dokumentasi pengujian dan hasil pengembangan sebagai bagian
+                                dari proses pengembangan sistem.</li>
+                            <li>Merancang desain antarmuka pengguna (<em>UI Design</em>) untuk website <em>Company
+                                    Profile</em> dalam rangka menyambut tahun baru dengan menggunakan
+                                <strong>TypeScript</strong>.</li>
+                        </ul>
+                        <div class="tech-tags">
+                            <span>React.js</span>
+                            <span>TypeScript</span>
+                            <span>REST API</span>
+                            <span>RBAC</span>
+                            <span>Functional Testing</span>
+                            <span>UI Design</span>
+                        </div>
+                    </article>
 
+                    <!-- Template untuk menambah pengalaman kerja/magang/organisasi:
+                    <article class="exp-card glass reveal">
+                        <div class="exp-marker" aria-hidden="true"></div>
+                        <div class="exp-header">
+                            <div>
+                                <span class="exp-type">Magang / Kerja / Organisasi</span>
+                                <h3>Posisi / Peran</h3>
+                                <p class="exp-org">Nama Perusahaan / Instansi</p>
+                            </div>
+                            <span class="exp-period">Bulan Tahun – Bulan Tahun</span>
+                        </div>
+                        <ul class="exp-list">
+                            <li>Tanggung jawab atau pencapaian utama pertama.</li>
+                            <li>Tanggung jawab atau pencapaian utama kedua.</li>
+                        </ul>
+                        <div class="tech-tags">
+                            <span>Teknologi / Keahlian</span>
+                        </div>
+                    </article>
+                    -->
+                </div>
+            </div>
+        </section>
+
+        <!-- KARYA / PROYEK -->
+        <section id="karya" class="section">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-kicker">Portofolio</span>
+                    <h2>Karya Pilihan</h2>
+                    <p>Kumpulan proyek magang, akademik, bootcamp, dan kolaborasi yang menunjukkan kemampuan saya.</p>
+                </div>
+
+                <div class="filter-bar reveal" role="tablist" aria-label="Filter kategori proyek">
+                    <button type="button" class="filter-btn active" data-filter="semua" role="tab"
+                        aria-selected="true">Semua (9)</button>
+                    <button type="button" class="filter-btn" data-filter="website" role="tab"
+                        aria-selected="false">Website (7)</button>
+                    <button type="button" class="filter-btn" data-filter="prototipe" role="tab"
+                        aria-selected="false">Prototipe (2)</button>
+                    <button type="button" class="filter-btn" data-filter="cloud" role="tab" aria-selected="false">Cloud
+                        (1)</button>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- 1. DASHBOARD INTERNAL TMI -->
+                    <article class="project-card glass reveal" data-category="website">
+                        <div class="project-thumb">
+                            <!-- Ganti placeholder di bawah dengan tag img saat gambar sudah tersedia:
+                            <img src="images/porto9/tmi1.png" alt="Tampilan proyek Dashboard Internal TMI" loading="lazy">
+                            -->
+                            <div class="project-thumb-placeholder" aria-label="Pratinjau gambar segera hadir">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect x="3" y="3" width="18" height="18" rx="3" />
+                                    <circle cx="8.5" cy="8.5" r="1.5" />
+                                    <path d="M21 15l-5-5L5 21" />
+                                </svg>
+                                <span>Gambar segera ditambahkan</span>
+                            </div>
+                            <span class="project-type-badge">Website</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta">Magang &bull; PT Trainers Management Indonesia</div>
+                            <h3>Dashboard Internal TMI</h3>
+                            <p>Dashboard internal berbasis Role-Based Access Control (RBAC) dengan integrasi REST API
+                                untuk mendukung pengelolaan data dan hak akses pengguna.</p>
+                            <div class="tech-tags">
+                                <span>React.js</span>
+                                <span>REST API</span>
+                                <span>RBAC</span>
+                                <span>Functional Testing</span>
+                            </div>
+                            <a href="portfolio/dashboardTmi.html" class="project-link">Lihat Selengkapnya &rarr;</a>
+                        </div>
+                    </article>
+
+                    <!-- 2. MANGOCHECK -->
+                    <article class="project-card glass reveal" data-category="website cloud">
+                        <div class="project-thumb">
+                            <img src="images/porto8/mm1.png" alt="Tampilan proyek MangoCheck" loading="lazy">
+                            <span class="project-type-badge">Cloud &amp; Website</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta">Proyek Kelompok &bull; Bangkit &amp; Skripsi</div>
+                            <h3>MangoCheck</h3>
+                            <p>Proyek yang dikembangkan saat mengikuti Bangkit Academy dan dilanjutkan sebagai tugas
+                                akhir (skripsi).</p>
+                            <div class="tech-tags">
+                                <span>Google Cloud</span>
+                                <span>React.js</span>
+                                <span>Python</span>
+                            </div>
+                            <a href="portfolio/mangoCheck.html" class="project-link">Lihat Selengkapnya &rarr;</a>
+                        </div>
+                    </article>
+
+                    <!-- 3. KNOW YOUR NEIGHBORHOOD -->
+                    <article class="project-card glass reveal" data-category="website">
+                        <div class="project-thumb">
+                            <img src="images/porto5/M8D1.png" alt="Tampilan proyek Know Your Neighborhood"
+                                loading="lazy">
+                            <span class="project-type-badge">Website</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta">Proyek Individu &bull; Lithan EduCLaas</div>
+                            <h3>Know Your Neighborhood</h3>
+                            <p>Aplikasi website pencarian toko lokal yang dikerjakan selama program bootcamp di Lithan
+                                EduCLaas.</p>
+                            <div class="tech-tags">
+                                <span>React.js</span>
+                                <span>Java Spring</span>
+                            </div>
+                            <a href="portfolio/kyn.html" class="project-link">Lihat Selengkapnya &rarr;</a>
+                        </div>
+                    </article>
+
+                    <!-- 4. ABC CARS -->
+                    <article class="project-card glass reveal" data-category="website">
+                        <div class="project-thumb">
+                            <img src="images/porto4/M7D1.png" alt="Tampilan proyek ABC Cars" loading="lazy">
+                            <span class="project-type-badge">Website</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta">Proyek Individu &bull; Lithan EduCLaas</div>
+                            <h3>ABC Cars</h3>
+                            <p>Portal penjualan mobil bekas dengan fitur pendaftaran pengguna, pencarian, serta
+                                autentikasi
+                                peran.</p>
+                            <div class="tech-tags">
+                                <span>Bootstrap</span>
+                                <span>Java Spring Boot</span>
+                            </div>
+                            <a href="portfolio/abcCars.html" class="project-link">Lihat Selengkapnya &rarr;</a>
+                        </div>
+                    </article>
+
+                    <!-- 5. ABC JOBS (WEBSITE) -->
+                    <article class="project-card glass reveal" data-category="website">
+                        <div class="project-thumb">
+                            <img src="images/porto3/M5D1.png" alt="Tampilan website ABC Jobs" loading="lazy">
+                            <span class="project-type-badge">Website</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta">Proyek Individu &bull; Lithan EduCLaas</div>
+                            <h3>ABC Jobs (Website)</h3>
+                            <p>Implementasi website portal lowongan kerja yang dikerjakan pada bootcamp Lithan EduCLaas.
+                            </p>
+                            <div class="tech-tags">
+                                <span>HTML</span>
+                                <span>Bootstrap</span>
+                                <span>Java Spring</span>
+                            </div>
+                            <a href="portfolio/abcJobsWeb.html" class="project-link">Lihat Selengkapnya &rarr;</a>
+                        </div>
+                    </article>
+
+                    <!-- 6. WORD WIZARDRY -->
+                    <article class="project-card glass reveal" data-category="website">
+                        <div class="project-thumb">
+                            <img src="images/porto6/M9P1.png" alt="Tampilan proyek Word Wizardry" loading="lazy">
+                            <span class="project-type-badge">Website</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta">Proyek Individu &bull; Tugas Akhir Kuliah</div>
+                            <h3>Word Wizardry</h3>
+                            <p>Proyek website interaktif yang dikerjakan untuk memenuhi tugas akhir mata kuliah.</p>
+                            <div class="tech-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>Bootstrap</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <a href="portfolio/ww.html" class="project-link">Lihat Selengkapnya &rarr;</a>
+                        </div>
+                    </article>
+
+                    <!-- 7. MINDFULL MENTOR -->
+                    <article class="project-card glass reveal" data-category="prototipe">
+                        <div class="project-thumb">
+                            <img src="images/porto7/MF1.png" alt="Tampilan prototipe MindFull Mentor" loading="lazy">
+                            <span class="project-type-badge">Prototipe</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta">Proyek Kelompok &bull; Tugas Akhir Kuliah</div>
+                            <h3>MindFull Mentor</h3>
+                            <p>Perancangan prototipe antarmuka aplikasi secara kolaboratif untuk tugas akhir mata
+                                kuliah.
+                            </p>
+                            <div class="tech-tags">
+                                <span>Figma</span>
+                                <span>UI/UX</span>
+                            </div>
+                            <a href="portfolio/mm.html" class="project-link">Lihat Selengkapnya &rarr;</a>
+                        </div>
+                    </article>
+
+                    <!-- 8. ABC JOBS (PROTOTIPE) -->
+                    <article class="project-card glass reveal" data-category="prototipe">
+                        <div class="project-thumb">
+                            <img src="images/porto2/M2D1.png" alt="Tampilan prototipe ABC Jobs" loading="lazy">
+                            <span class="project-type-badge">Prototipe</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta">Proyek Individu &bull; Lithan EduCLaas</div>
+                            <h3>ABC Jobs (Prototipe)</h3>
+                            <p>Proyek kedua bootcamp berupa perancangan prototipe alur dan antarmuka portal kerja.</p>
+                            <div class="tech-tags">
+                                <span>Axure</span>
+                                <span>UI/UX</span>
+                            </div>
+                            <a href="portfolio/abcJobsProto.html" class="project-link">Lihat Selengkapnya &rarr;</a>
+                        </div>
+                    </article>
+
+                    <!-- 9. ABC LEARNING CENTER -->
+                    <article class="project-card glass reveal" data-category="website">
+                        <div class="project-thumb">
+                            <img src="images/porto1/p1.png" alt="Tampilan proyek ABC Learning Center" loading="lazy">
+                            <span class="project-type-badge">Website</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta">Proyek Individu &bull; Lithan EduCLaas</div>
+                            <h3>ABC Learning Center</h3>
+                            <p>Proyek website pertama yang dikerjakan saat mengikuti bootcamp di Lithan EduCLaas.</p>
+                            <div class="tech-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <a href="portfolio/abcLearningCenter.html" class="project-link">Lihat Selengkapnya
+                                &rarr;</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERTIFIKAT -->
+        <section id="sertifikat" class="section">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-kicker">Pencapaian</span>
+                    <h2>Sertifikat &amp; Lisensi</h2>
+                    <p>Sertifikasi kompetensi dari Dicoding di bidang pengembangan web, cloud computing, dan machine
+                        learning.</p>
+                </div>
+
+                <div class="certs-grid" id="certsGrid">
+                    <article class="cert-card glass reveal">
+                        <button type="button" class="cert-preview-btn" data-cert-img="images/sertif/cloud engineer.jpg"
+                            data-cert-title="Menjadi Google Cloud Engineer"
+                            data-cert-url="https://www.dicoding.com/certificates/L4PQ5YW9QZO1">
+                            <img src="images/sertif/cloud engineer.jpg" alt="Sertifikat Menjadi Google Cloud Engineer"
+                                loading="lazy">
+                            <span class="cert-zoom-hint">Perbesar</span>
+                        </button>
+                        <div class="cert-body">
+                            <span class="cert-issuer">Dicoding</span>
+                            <h3>Menjadi Google Cloud Engineer</h3>
+                            <a href="https://www.dicoding.com/certificates/L4PQ5YW9QZO1" target="_blank"
+                                rel="noopener noreferrer" class="cert-verify-link">Verifikasi Sertifikat &rarr;</a>
+                        </div>
+                    </article>
+
+                    <article class="cert-card glass reveal">
+                        <button type="button" class="cert-preview-btn" data-cert-img="images/sertif/AI dengan Cloud.jpg"
+                            data-cert-title="Belajar Penerapan Machine Learning dengan Google Cloud"
+                            data-cert-url="https://www.dicoding.com/certificates/6RPNY5R79Z2M">
+                            <img src="images/sertif/AI dengan Cloud.jpg"
+                                alt="Sertifikat Belajar Penerapan Machine Learning dengan Google Cloud" loading="lazy">
+                            <span class="cert-zoom-hint">Perbesar</span>
+                        </button>
+                        <div class="cert-body">
+                            <span class="cert-issuer">Dicoding</span>
+                            <h3>Belajar Penerapan Machine Learning dengan Google Cloud</h3>
+                            <a href="https://www.dicoding.com/certificates/6RPNY5R79Z2M" target="_blank"
+                                rel="noopener noreferrer" class="cert-verify-link">Verifikasi Sertifikat &rarr;</a>
+                        </div>
+                    </article>
+
+                    <article class="cert-card glass reveal">
+                        <button type="button" class="cert-preview-btn" data-cert-img="images/sertif/backend cloud.jpg"
+                            data-cert-title="Belajar Membuat Aplikasi Back-End untuk Pemula dengan Google Cloud"
+                            data-cert-url="https://www.dicoding.com/certificates/GRX540GM2P0M">
+                            <img src="images/sertif/backend cloud.jpg"
+                                alt="Sertifikat Belajar Membuat Aplikasi Back-End untuk Pemula dengan Google Cloud"
+                                loading="lazy">
+                            <span class="cert-zoom-hint">Perbesar</span>
+                        </button>
+                        <div class="cert-body">
+                            <span class="cert-issuer">Dicoding</span>
+                            <h3>Belajar Membuat Aplikasi Back-End untuk Pemula dengan Google Cloud</h3>
+                            <a href="https://www.dicoding.com/certificates/GRX540GM2P0M" target="_blank"
+                                rel="noopener noreferrer" class="cert-verify-link">Verifikasi Sertifikat &rarr;</a>
+                        </div>
+                    </article>
+
+                    <article class="cert-card glass reveal">
+                        <button type="button" class="cert-preview-btn" data-cert-img="images/sertif/react.jpg"
+                            data-cert-title="Belajar Membuat Aplikasi Web dengan React"
+                            data-cert-url="https://www.dicoding.com/certificates/98XW08JRJXM3">
+                            <img src="images/sertif/react.jpg"
+                                alt="Sertifikat Belajar Membuat Aplikasi Web dengan React" loading="lazy">
+                            <span class="cert-zoom-hint">Perbesar</span>
+                        </button>
+                        <div class="cert-body">
+                            <span class="cert-issuer">Dicoding</span>
+                            <h3>Belajar Membuat Aplikasi Web dengan React</h3>
+                            <a href="https://www.dicoding.com/certificates/98XW08JRJXM3" target="_blank"
+                                rel="noopener noreferrer" class="cert-verify-link">Verifikasi Sertifikat &rarr;</a>
+                        </div>
+                    </article>
+
+                    <article class="cert-card glass reveal">
+                        <button type="button" class="cert-preview-btn" data-cert-img="images/sertif/Frontend Pemula.jpg"
+                            data-cert-title="Belajar Membuat Front-End Web untuk Pemula"
+                            data-cert-url="https://www.dicoding.com/certificates/N9ZONN65DXG5">
+                            <img src="images/sertif/Frontend Pemula.jpg"
+                                alt="Sertifikat Belajar Membuat Front-End Web untuk Pemula" loading="lazy">
+                            <span class="cert-zoom-hint">Perbesar</span>
+                        </button>
+                        <div class="cert-body">
+                            <span class="cert-issuer">Dicoding</span>
+                            <h3>Belajar Membuat Front-End Web untuk Pemula</h3>
+                            <a href="https://www.dicoding.com/certificates/N9ZONN65DXG5" target="_blank"
+                                rel="noopener noreferrer" class="cert-verify-link">Verifikasi Sertifikat &rarr;</a>
+                        </div>
+                    </article>
+
+                    <article class="cert-card glass reveal">
+                        <button type="button" class="cert-preview-btn" data-cert-img="images/sertif/js.jpg"
+                            data-cert-title="Belajar Dasar Pemrograman JavaScript"
+                            data-cert-url="https://www.dicoding.com/certificates/MRZMWW42NPYQ">
+                            <img src="images/sertif/js.jpg" alt="Sertifikat Belajar Dasar Pemrograman JavaScript"
+                                loading="lazy">
+                            <span class="cert-zoom-hint">Perbesar</span>
+                        </button>
+                        <div class="cert-body">
+                            <span class="cert-issuer">Dicoding</span>
+                            <h3>Belajar Dasar Pemrograman JavaScript</h3>
+                            <a href="https://www.dicoding.com/certificates/MRZMWW42NPYQ" target="_blank"
+                                rel="noopener noreferrer" class="cert-verify-link">Verifikasi Sertifikat &rarr;</a>
+                        </div>
+                    </article>
+
+                    <!-- Sertifikat tambahan (disembunyikan default agar halaman ringkas) -->
+                    <article class="cert-card glass cert-extra is-hidden">
+                        <button type="button" class="cert-preview-btn" data-cert-img="images/sertif/web.jpg"
+                            data-cert-title="Belajar Dasar Pemrograman Web"
+                            data-cert-url="https://www.dicoding.com/certificates/JMZVOO23NXN9">
+                            <img src="images/sertif/web.jpg" alt="Sertifikat Belajar Dasar Pemrograman Web"
+                                loading="lazy">
+                            <span class="cert-zoom-hint">Perbesar</span>
+                        </button>
+                        <div class="cert-body">
+                            <span class="cert-issuer">Dicoding</span>
+                            <h3>Belajar Dasar Pemrograman Web</h3>
+                            <a href="https://www.dicoding.com/certificates/JMZVOO23NXN9" target="_blank"
+                                rel="noopener noreferrer" class="cert-verify-link">Verifikasi Sertifikat &rarr;</a>
+                        </div>
+                    </article>
+
+                    <article class="cert-card glass cert-extra is-hidden">
+                        <button type="button" class="cert-preview-btn" data-cert-img="images/sertif/GITHUB.jpg"
+                            data-cert-title="Belajar Dasar Git dengan GitHub"
+                            data-cert-url="https://www.dicoding.com/certificates/2VX3RGJD3ZYQ">
+                            <img src="images/sertif/GITHUB.jpg" alt="Sertifikat Belajar Dasar Git dengan GitHub"
+                                loading="lazy">
+                            <span class="cert-zoom-hint">Perbesar</span>
+                        </button>
+                        <div class="cert-body">
+                            <span class="cert-issuer">Dicoding</span>
+                            <h3>Belajar Dasar Git dengan GitHub</h3>
+                            <a href="https://www.dicoding.com/certificates/2VX3RGJD3ZYQ" target="_blank"
+                                rel="noopener noreferrer" class="cert-verify-link">Verifikasi Sertifikat &rarr;</a>
+                        </div>
+                    </article>
+
+                    <article class="cert-card glass cert-extra is-hidden">
+                        <button type="button" class="cert-preview-btn" data-cert-img="images/sertif/logika.jpg"
+                            data-cert-title="Pengenalan ke Logika Pemrograman (Programming Logic 101)"
+                            data-cert-url="https://www.dicoding.com/certificates/2VX3RQJJNZYQ">
+                            <img src="images/sertif/logika.jpg"
+                                alt="Sertifikat Pengenalan ke Logika Pemrograman (Programming Logic 101)"
+                                loading="lazy">
+                            <span class="cert-zoom-hint">Perbesar</span>
+                        </button>
+                        <div class="cert-body">
+                            <span class="cert-issuer">Dicoding</span>
+                            <h3>Pengenalan ke Logika Pemrograman (Programming Logic 101)</h3>
+                            <a href="https://www.dicoding.com/certificates/2VX3RQJJNZYQ" target="_blank"
+                                rel="noopener noreferrer" class="cert-verify-link">Verifikasi Sertifikat &rarr;</a>
+                        </div>
+                    </article>
+
+                    <article class="cert-card glass cert-extra is-hidden">
+                        <button type="button" class="cert-preview-btn" data-cert-img="images/sertif/Dasar Software.jpg"
+                            data-cert-title="Memulai Dasar Pemrograman untuk Menjadi Pengembang Software"
+                            data-cert-url="https://www.dicoding.com/certificates/NVP7QRO1WZR0">
+                            <img src="images/sertif/Dasar Software.jpg"
+                                alt="Sertifikat Memulai Dasar Pemrograman untuk Menjadi Pengembang Software"
+                                loading="lazy">
+                            <span class="cert-zoom-hint">Perbesar</span>
+                        </button>
+                        <div class="cert-body">
+                            <span class="cert-issuer">Dicoding</span>
+                            <h3>Memulai Dasar Pemrograman untuk Menjadi Pengembang Software</h3>
+                            <a href="https://www.dicoding.com/certificates/NVP7QRO1WZR0" target="_blank"
+                                rel="noopener noreferrer" class="cert-verify-link">Verifikasi Sertifikat &rarr;</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="certs-actions reveal">
+                    <button type="button" class="cta-button cta-secondary" id="toggleCertsBtn" aria-expanded="false">
+                        Tampilkan Semua Sertifikat (10)
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- KONTAK -->
+        <section id="kontak" class="section section-contact">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-kicker">Mari Terhubung</span>
+                    <h2>Hubungi Saya</h2>
+                    <p>Jangan ragu untuk menghubungi saya terkait peluang kerja, kolaborasi proyek, atau diskusi
+                        teknologi.</p>
+                </div>
+
+                <div class="contact-grid reveal">
                     <div class="contact-info glass">
-                        <h2>Contact Information</h2>
+                        <h3>Informasi Kontak</h3>
 
-                        <div class="contact-item">
-                            <div class="contact-item-icon">📧</div>
+                        <a href="mailto:fauraalyrianas@gmail.com" class="contact-item contact-item-link">
+                            <div class="contact-item-icon" aria-hidden="true">📧</div>
                             <div class="contact-item-text">
                                 <h4>Email</h4>
                                 <p>fauraalyrianas@gmail.com</p>
                             </div>
-                        </div>
+                        </a>
 
-                        <div class="contact-item">
-                            <div class="contact-item-icon">📞</div>
+                        <a href="https://wa.me/6287837659605" target="_blank" rel="noopener noreferrer"
+                            class="contact-item contact-item-link">
+                            <div class="contact-item-icon" aria-hidden="true">📞</div>
                             <div class="contact-item-text">
-                                <h4>Phone</h4>
+                                <h4>Telepon / WhatsApp</h4>
                                 <p>+62 878-3765-9605</p>
                             </div>
-                        </div>
+                        </a>
 
-                        <div class="contact-item">
-                            <div class="contact-item-icon">💼</div>
+                        <a href="https://www.linkedin.com/in/faura-alyriana-shakira-021b97250/" target="_blank"
+                            rel="noopener noreferrer" class="contact-item contact-item-link">
+                            <div class="contact-item-icon" aria-hidden="true">💼</div>
                             <div class="contact-item-text">
                                 <h4>LinkedIn</h4>
-                                <a
-                                    href="https://www.linkedin.com/in/faura-alyriana-shakira-021b97250/">faura-alyriana-shakira-021b97250</a>
+                                <p>faura-alyriana-shakira-021b97250</p>
+                            </div>
+                        </a>
+
+                        <div class="contact-item">
+                            <div class="contact-item-icon" aria-hidden="true">📍</div>
+                            <div class="contact-item-text">
+                                <h4>Lokasi</h4>
+                                <p>Kec. Leuwigoong, Kab. Garut, Jawa Barat</p>
                             </div>
                         </div>
                     </div>
-                </section>
-            </div>
-        </div>
-    </div>
 
-    <!-- SINGLE FOOTER -->
+                    <div class="contact-map-card glass">
+                        <h3>Lokasi</h3>
+                        <div class="map-container">
+                            <iframe title="Peta lokasi Garut, Jawa Barat"
+                                src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3959.1816207858806!2d107.94831417499819!3d-7.104938992898436!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zN8KwMDYnMTcuOCJTIDEwN8KwNTcnMDMuMiJF!5e0!3m2!1sid!2sid!4v1774608701011!5m2!1sid!2sid"
+                                allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
     <div id="footer">
         <div class="container">
             <footer class="glass">
                 <div class="footer-content">
                     <div class="footer-links">
-                        <a href="#" onclick="showPage('about')">About Me</a>
-                        <a href="https://www.linkedin.com/in/faura-alyriana-shakira-021b97250/">My LinkedIn</a>
-                        <a href="#" onclick="showPage('contact')">Contact</a>
+                        <a href="#beranda">Beranda</a>
+                        <a href="#tentang">Tentang</a>
+                        <a href="#pengalaman">Pengalaman</a>
+                        <a href="#karya">Karya</a>
+                        <a href="#sertifikat">Sertifikat</a>
+                        <a href="#kontak">Kontak</a>
+                        <a href="https://www.linkedin.com/in/faura-alyriana-shakira-021b97250/" target="_blank"
+                            rel="noopener noreferrer">LinkedIn</a>
                     </div>
                     <div class="copyright">
-                        &copy; 2026 Faura Alyriana Shakira. All rights reserved.
-                        Provided by <a rel="nofollow" href="https://templatemo.com" target="_blank">TemplateMo</a>
+                        &copy; 2026 Faura Alyriana Shakira. Hak cipta dilindungi.
+                        Template dasar oleh <a rel="nofollow noopener noreferrer" href="https://templatemo.com"
+                            target="_blank">TemplateMo</a>
                     </div>
                 </div>
             </footer>
         </div>
     </div>
 
-    <script src="templatemo-glossy-touch.js"></script>
+    <!-- MODAL PRATINJAU SERTIFIKAT -->
+    <div class="modal fade" id="certModal" tabindex="-1" aria-labelledby="certModalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content glass modal-glass">
+                <div class="modal-header">
+                    <h3 class="modal-title fs-5" id="certModalTitle">Pratinjau Sertifikat</h3>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                        aria-label="Tutup"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img id="certModalImg" src="" alt="" class="img-fluid rounded">
+                </div>
+                <div class="modal-footer">
+                    <a id="certModalLink" href="#" target="_blank" rel="noopener noreferrer"
+                        class="cta-button cta-primary btn-sm-custom">
+                        Verifikasi di Dicoding
+                    </a>
+                    <button type="button" class="cta-button cta-secondary btn-sm-custom" data-bs-dismiss="modal">
+                        Tutup
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
         crossorigin="anonymous"></script>
-
+    <script src="templatemo-glossy-touch.js"></script>
 </body>
 
 </html>

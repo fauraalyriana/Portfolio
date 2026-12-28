@@ -1,18 +1,18 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+    <title>ABC Jobs (Website) | Portofolio Faura Alyriana Shakira</title>
 
-    <link rel="stylesheet" href="../templatemo-glossy-touch.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="../templatemo-glossy-touch.css">
 </head>
 
 <body>
-    <div class="bg-shapes">
+    <div class="bg-shapes" aria-hidden="true">
         <div class="shape"></div>
         <div class="shape"></div>
         <div class="shape"></div>
@@ -21,24 +21,20 @@
         <div class="shape"></div>
     </div>
 
-    <!-- SINGLE NAVIGATION HEADER -->
-    <header>
+    <header class="site-header">
         <div class="container">
-            <nav class="glass">
-                <div class="logo" onclick="showPage('home')">
+            <nav class="glass" aria-label="Navigasi detail proyek">
+                <a href="../index.html" class="logo">
                     <div class="logo-icon">
-                        <svg viewBox="0 0 48 48" fill="white" xmlns="http://www.w3.org/2000/svg">
-                            <!-- Grid of circles with varying sizes -->
+                        <svg viewBox="0 0 48 48" fill="white" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                             <circle cx="16" cy="16" r="5" opacity="0.9" />
                             <circle cx="32" cy="16" r="4" opacity="0.8" />
                             <circle cx="16" cy="32" r="4" opacity="0.7" />
                             <circle cx="32" cy="32" r="5" opacity="0.85" />
-                            <!-- Small accent dots -->
                             <circle cx="24" cy="8" r="2" opacity="1" />
                             <circle cx="8" cy="24" r="2" opacity="0.9" />
                             <circle cx="40" cy="24" r="2" opacity="0.9" />
                             <circle cx="24" cy="40" r="2" opacity="1" />
-                            <!-- Tiny corner dots -->
                             <circle cx="8" cy="8" r="1" opacity="0.6" />
                             <circle cx="40" cy="8" r="1" opacity="0.6" />
                             <circle cx="8" cy="40" r="1" opacity="0.6" />
@@ -46,126 +42,124 @@
                         </svg>
                     </div>
                     <span>Faura Alyriana Shakira</span>
-                </div>
-                <div class="nav-links">
-                    <a href="../index.html">Kembali</a>
-                </div>
+                </a>
+                <a href="../index.html#karya" class="cta-button cta-secondary btn-sm-custom">&larr; Kembali</a>
             </nav>
         </div>
     </header>
 
-    <!-- HOME PAGE -->
-    <div class="container">
-        <div class="content-wrapper my-4">
-            <section class="hero glass">
-                <div class="hero-info">
-                    <h1>Project information</h1>
-                    <hr>
+    <main class="container project-detail-shell">
+        <section class="project-hero glass">
+            <div class="project-detail-main">
+                <span class="project-detail-badge">Website</span>
+                <h1>ABC Jobs (Website)</h1>
+                <p><strong>ABC Jobs</strong> adalah website portal komunitas karier yang menyerupai LinkedIn. Portal
+                    ini memungkinkan pengguna melakukan registrasi, login, memperbarui profil, mengatur ulang kata sandi,
+                    mencari pengguna lain, serta melihat profil pengguna lainnya.</p>
+                <p>Pada proyek implementasi lanjutan ini, saya menggunakan <strong>Eclipse IDE</strong> sebagai
+                    editor pengembangan, <strong>Bootstrap</strong> pada sisi <em>frontend</em> untuk membangun tata
+                    letak yang rapi dan responsif, serta <strong>Java Spring</strong> pada sisi <em>backend</em> untuk
+                    mengatur logika bisnis, validasi data, pengelolaan sesi pengguna, dan integrasi dengan basis data.</p>
+
+                <div class="project-detail-highlights">
+                    <h2>Pencapaian Utama</h2>
                     <ul>
-                        <li>Categori: Website</li>
-                        <li>Tanggal Projek: 3 Maret, 2023</li>
-                        <li>Teknologi: Java Spring, Bootstrap</li>
-                        <li>Alat: Eclipse IDE</li>
-                        <li>Berhasil menerapkan validasi form</li>
-                        <li>Berhasil membuat sekitar 5 halaman</li>
-                        <li>Code: <a href="https://github.com/fauraalyriana/ABCJobs">Link
-                                Github</a></li>
-                        <li>Projeck Report: <a
-                                href="https://drive.google.com/drive/folders/1P_oleSECwUPkFZjeUV4uZOfScHMtFMki?usp=drive_link">File
-                                pdf</a></li>
+                        <li>Menerapkan validasi formulir serta pengelolaan sesi pengguna dengan Java Spring.</li>
+                        <li>Menyelesaikan implementasi halaman utama portal lowongan kerja dan komunitas.</li>
+                        <li>Mendokumentasikan hasil pengembangan dalam laporan proyek.</li>
                     </ul>
                 </div>
-                <div class="hero-content">
-                    <h1>ABC JOBS</h1>
-                    <p>ABC Jobs adalah sebuah website portal komunitas yang mirip dengan LinkedIn. Portal ini
-                        memungkinkan pengguna untuk melakukan registrasi, login, memperbarui profil, mereset kata sandi,
-                        mencari pengguna lain, serta melihat profil pengguna lainnya.</p>
+            </div>
 
-                    <p>Pada proyek lanjutan portal komunitas ABC Jobs, saya memutuskan untuk meningkatkan pengalaman
-                        pengguna dengan menggunakan teknologi yang lebih canggih, yaitu dengan memanfaatkan Eclipse
-                        sebagai code editor. Untuk bagian frontend, saya memilih menggunakan Bootstrap, yaitu framework
-                        CSS yang populer dan responsif. Dengan Bootstrap, saya dapat dengan mudah merancang tampilan
-                        website yang menarik, memiliki layout yang rapi, serta mengikuti tren desain terbaru. Sementara
-                        itu, untuk backend, saya menggunakan Java Spring, yaitu framework Java yang kuat dan banyak
-                        digunakan untuk pengembangan aplikasi web. Java Spring menyediakan berbagai fitur yang mendukung
-                        pengembangan aplikasi berskala besar dan andal. Saya memanfaatkan Spring Framework untuk
-                        mengatur logika bisnis, melakukan validasi data, mengelola sesi pengguna, serta mengintegrasikan
-                        aplikasi dengan database.</p>
-
-                    <p>Dengan menggabungkan Bootstrap pada sisi frontend dan Java Spring pada sisi backend, saya
-                        berhasil membangun portal komunitas ABC Jobs yang andal, aman, dan mudah diakses oleh pengguna.
-                        Dengan fokus pada kualitas dan performa, saya memastikan bahwa website ini mampu memberikan
-                        pengalaman yang lancar dan memuaskan bagi seluruh pengguna.
-                    </p>
+            <aside class="project-meta-panel" aria-label="Informasi proyek">
+                <h2>Informasi Proyek</h2>
+                <dl class="project-meta-list">
+                    <div class="project-meta-row">
+                        <dt>Kategori</dt>
+                        <dd>Website</dd>
+                    </div>
+                    <div class="project-meta-row">
+                        <dt>Tanggal Proyek</dt>
+                        <dd>3 Maret 2023</dd>
+                    </div>
+                    <div class="project-meta-row">
+                        <dt>Teknologi</dt>
+                        <dd>Java Spring &amp; Bootstrap</dd>
+                    </div>
+                    <div class="project-meta-row">
+                        <dt>Alat</dt>
+                        <dd>Eclipse IDE</dd>
+                    </div>
+                </dl>
+                <div class="project-links-row">
+                    <a href="https://github.com/fauraalyriana/ABCJobs" target="_blank" rel="noopener noreferrer"
+                        class="cta-button cta-primary btn-sm-custom">Kode (GitHub)</a>
+                    <a href="https://drive.google.com/drive/folders/1P_oleSECwUPkFZjeUV4uZOfScHMtFMki?usp=drive_link"
+                        target="_blank" rel="noopener noreferrer" class="cta-button cta-secondary btn-sm-custom">Laporan
+                        (PDF)</a>
                 </div>
-            </section>
+            </aside>
+        </section>
 
-            <section>
-                <div id="carouselExampleIndicators" class="carousel slide w-50 mx-auto">
-                    <div class="carousel-inner service-grid">
+        <section class="gallery-card glass project-gallery">
+            <div class="gallery-toolbar">
+                <div class="gallery-toolbar-left">
+                    <h2>Galeri Tangkapan Layar</h2>
+                    <span class="gallery-counter">1 / 6</span>
+                </div>
+                <div class="gallery-toolbar-actions">
+                    <button type="button" class="gallery-nav-btn" data-bs-target="#projectCarousel"
+                        data-bs-slide="prev" aria-label="Gambar sebelumnya">&lsaquo;</button>
+                    <button type="button" class="gallery-nav-btn" data-bs-target="#projectCarousel"
+                        data-bs-slide="next" aria-label="Gambar berikutnya">&rsaquo;</button>
+                    <button type="button" class="gallery-zoom-btn">Perbesar</button>
+                </div>
+            </div>
+            <p class="gallery-hint">Gulir di dalam bingkai untuk melihat halaman penuh, atau klik gambar untuk memperbesar.</p>
+            <div class="gallery-stage">
+                <div id="projectCarousel" class="carousel slide" data-bs-interval="false">
+                    <div class="carousel-inner">
                         <div class="carousel-item active">
-                            <div class="carousel-img-wrapper">
-                                <img src="../images/porto3/M5D1.png" class="" alt="">
+                            <div class="gallery-scroll-frame">
+                                <img src="../images/porto3/M5D1.png" alt="ABC Jobs Website - Halaman 1">
                             </div>
                         </div>
                         <div class="carousel-item">
-                            <div class="carousel-img-wrapper">
-                                <img src="../images/porto3/M5D2.png" alt="">
+                            <div class="gallery-scroll-frame">
+                                <img src="../images/porto3/M5D2.png" alt="ABC Jobs Website - Halaman 2">
                             </div>
                         </div>
                         <div class="carousel-item">
-                            <div class="carousel-img-wrapper">
-                                <img src="../images/porto3/M5D3.png" alt="">
+                            <div class="gallery-scroll-frame">
+                                <img src="../images/porto3/M5D3.png" alt="ABC Jobs Website - Halaman 3">
                             </div>
                         </div>
                         <div class="carousel-item">
-                            <div class="carousel-img-wrapper">
-                                <img src="../images/porto3/M5D4.png" alt="">
+                            <div class="gallery-scroll-frame">
+                                <img src="../images/porto3/M5D4.png" alt="ABC Jobs Website - Halaman 4">
                             </div>
                         </div>
                         <div class="carousel-item">
-                            <div class="carousel-img-wrapper">
-                                <img src="../images/porto3/M5D5.png" alt="">
+                            <div class="gallery-scroll-frame">
+                                <img src="../images/porto3/M5D5.png" alt="ABC Jobs Website - Halaman 5">
                             </div>
                         </div>
                         <div class="carousel-item">
-                            <div class="carousel-img-wrapper">
-                                <img src="../images/porto2/M2D7.png" alt="">
-                            </div>
-                        </div>
-                        <div class="carousel-item">
-                            <div class="carousel-img-wrapper">
-                                <img src="../images/porto2/M2D8.png" alt="">
-                            </div>
-                        </div>
-                        <div class="carousel-item">
-                            <div class="carousel-img-wrapper">
-                                <img src="../images/porto2/M2D9.png" alt="">
+                            <div class="gallery-scroll-frame">
+                                <img src="../images/porto3/M5D6.png" alt="ABC Jobs Website - Halaman Profil">
                             </div>
                         </div>
                     </div>
-
-                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
-                        data-bs-slide="prev">
-                        <span class="carousel-control-prev-icon"></span>
-                    </button>
-
-                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
-                        data-bs-slide="next">
-                        <span class="carousel-control-next-icon"></span>
-                    </button>
                 </div>
-            </section>
-        </div>
-    </div>
+            </div>
+            <div class="gallery-thumbs" aria-label="Pilih gambar"></div>
+        </section>
+    </main>
 
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
-        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
         crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
-        integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
-        crossorigin="anonymous"></script>
-    <script src="/templatemo-glossy-touch.js"></script>
+    <script src="../templatemo-glossy-touch.js"></script>
 </body>
 
 </html>
