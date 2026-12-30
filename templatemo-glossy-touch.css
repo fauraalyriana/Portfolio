@@ -1567,6 +1567,22 @@ nav {
     background: transparent;
 }
 
+/* Mode khusus tangkapan layar landscape (mis. dashboard) */
+.project-gallery.is-landscape .gallery-scroll-frame {
+    height: auto;
+    min-height: 320px;
+    max-height: 78vh;
+    align-items: center;
+    padding: 18px;
+    overflow-y: auto;
+}
+
+.project-gallery.is-landscape .gallery-scroll-frame img {
+    width: 100%;
+    max-width: 1080px;
+    background: transparent;
+}
+
 .gallery-thumbs {
     display: flex;
     gap: 10px;
